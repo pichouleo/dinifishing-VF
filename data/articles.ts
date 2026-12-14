@@ -799,4 +799,187 @@ Los embalses de Extremadura en esta época son paisajes abiertos, una luz magní
       `,
     },
   },
+  {
+    id: '6',
+    slug: 'reconversion-facteur-guide-peche-extremadura',
+    title: {
+      fr: 'De facteur dans le Tarn à guide de pêche en Extremadura',
+      en: 'From postman in the Tarn to fishing guide in Extremadura',
+      es: 'De cartero en el Tarn a guía de pesca en Extremadura',
+    },
+    excerpt: {
+      fr: "La Dépêche du Midi a consacré un portrait à Cédric Gandini en octobre 2026. Retour sur une reconversion : la sacoche de facteur troquée contre le volant d'un bateau sur les barrages d'Extremadura.",
+      en: 'In October 2026 the regional daily La Dépêche du Midi ran a portrait of Cédric Gandini. A look back at a career change: the postman\'s bag swapped for the wheel of a boat on the reservoirs of Extremadura.',
+      es: 'En octubre de 2026 el diario La Dépêche du Midi dedicó un retrato a Cédric Gandini. Repasamos un cambio de rumbo: la cartera del cartero cambiada por el timón de una embarcación en los embalses de Extremadura.',
+    },
+    date: '2026-12-14',
+    image: '/blog/article-presse-reconversion.jpg',
+    content: {
+      fr: `
+# De facteur dans le Tarn à guide de pêche en Extremadura
+
+*Sujet paru dans La Dépêche du Midi le 26 octobre 2026, sous la signature d'E. L. Nous en reprenons ici les grandes lignes — [lire l'article original](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+
+Il y a quelques années encore, Cédric Gandini distribuait le courrier dans les rues de Graulhet, dans le Tarn. Aujourd'hui, à 43 ans, il passe ses journées au volant d'un bateau sur les barrages d'Extremadura, dans le sud-ouest de l'Espagne. Entre les deux : une reconversion menée sans filet, et une passion qui ne l'a jamais lâché.
+
+## La pêche avant le métier
+
+Bien avant de songer à en vivre, Cédric a usé ses bottes sur les berges du Tarn. En 2016, il passe le BPJEPS moniteur guide de pêche, avec l'idée de transmettre plutôt que de simplement pratiquer. Une année d'animations, de publics très différents, de rencontres — et la confirmation qu'il tient là son métier.
+
+L'Espagne, elle, le travaille depuis longtemps. Il y est venu pêcher plusieurs années comme client, assez pour apprendre la région, ses barrages et son potentiel.
+
+## 2023 : l'occasion à ne pas laisser passer
+
+Une société spécialisée dans les séjours de pêche cherche un repreneur à Valdecaballeros, à environ 2 h 30 de Madrid, au bord du Guadiana. L'opportunité est belle, le risque aussi : Cédric ne maîtrise alors ni la langue, ni les rouages de l'administration espagnole.
+
+Il quitte le Tarn et se lance seul, à la tête d'une grosse structure au cœur d'un vaste territoire de pêche. Trois ans plus tard, il ne le regrette pas une seconde.
+
+**« C'était une grosse prise de risque, mais je ne le regrette pas ! »**
+
+## Un vaste terrain de jeu
+
+Le logement se trouve à quelques minutes de plusieurs barrages, et le bateau, un Tracker 175 TXW, accueille jusqu'à trois personnes à bord. Les séjours se composent à la carte : hébergement sur place, ou simplement des journées de guidage.
+
+Et surtout — c'est ce qui distingue Dini Fishing de la plupart des guides de la région — vous pouvez venir avec votre propre bateau et le mettre à l'eau directement sur nos spots, avec votre float tube, ou pêcher du bord. Le guide s'adapte à votre façon de pêcher, et pas l'inverse.
+
+## Des journées longues, des pêcheurs de tous horizons
+
+Certains clients passent huit à dix heures sur le bateau. La clientèle est variée : débutants qui n'ont jamais lancé un leurre, pêcheurs confirmés venus chercher du gros, personnes en situation de handicap.
+
+Il y a aussi les histoires que l'on ne prévoit pas. Cédric se souvient d'un groupe de joueurs de poker en ligne qui ne s'étaient jamais rencontrés autrement que derrière un écran, et qui ont choisi un séjour de pêche pour enfin se voir en vrai.
+
+## Brochets, black-bass et no-kill intégral
+
+Les espèces recherchées sont principalement le brochet et le black-bass, aux leurres le plus souvent, à la mouche selon les saisons. Le brochet se pêche ici en chasseur à l'affût, le long des herbiers et des cassures.
+
+Sur le bateau, la règle ne souffre aucune exception : tous les poissons sont remis à l'eau. No-kill intégral. C'est à ce prix que le plaisir de la pêche et le respect du milieu tiennent ensemble sur la durée.
+
+## Le Tarn n'est jamais très loin
+
+Installé en Espagne, Cédric n'a pas oublié Graulhet. Chaque été, la famille remonte dans le Tarn — et il y retourne pêcher.
+
+*« Même en vacances ici, je ne peux pas m'empêcher d'aller pêcher. C'est en moi ! »*
+
+## Venir pêcher avec nous
+
+Nature. Passion. Bonne humeur. La formule n'a pas changé depuis le premier jour.
+
+Si vous souhaitez organiser un séjour, écrivez-nous ou contactez-nous directement par WhatsApp : nous construirons le programme selon vos espèces cibles, votre niveau et vos envies. Contactez-nous pour connaître les tarifs.
+
+---
+
+*Article original : [La Dépêche du Midi, 26 octobre 2026](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+      `,
+      en: `
+# From postman in the Tarn to fishing guide in Extremadura
+
+*Based on a feature published by La Dépêche du Midi on 26 October 2026, by E. L. — [read the original article](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+
+Only a few years ago, Cédric Gandini was delivering the mail in the streets of Graulhet, in the Tarn. Today, at 43, he spends his days at the wheel of a boat on the reservoirs of Extremadura, in south-western Spain. In between: a career change made without a safety net, and a passion that never let go of him.
+
+## Fishing came before the job
+
+Long before he thought of making a living from it, Cédric wore out his boots on the banks of the Tarn. In 2016 he took the French fishing-guide instructor qualification, with the idea of passing something on rather than simply fishing himself. A year of running sessions for very different groups, of meeting people — and the confirmation that this was his trade.
+
+Spain had been on his mind for a long time. He had fished there as a client for several years, long enough to learn the region, its reservoirs and its potential.
+
+## 2023: the opportunity he could not let pass
+
+A company specialising in fishing stays was looking for a buyer in Valdecaballeros, about two and a half hours from Madrid, on the banks of the Guadiana. The opportunity was a fine one, and so was the risk: at the time Cédric spoke neither the language nor the language of Spanish paperwork.
+
+He left the Tarn and set out on his own, at the head of a substantial operation in the middle of a vast fishing territory. Three years on, he does not regret it for a second.
+
+**"It was a big risk to take, but I don't regret it."**
+
+## A vast playing field
+
+The accommodation sits a few minutes from several reservoirs, and the boat, a Tracker 175 TXW, takes up to three people aboard. Stays are put together to order: accommodation on site, or simply guided days on the water.
+
+And above all — this is what sets Dini Fishing apart from most guides in the region — you can come with your own boat and launch it straight onto our spots, with your float tube, or fish from the bank. The guide adapts to the way you fish, not the other way round.
+
+## Long days, anglers of every kind
+
+Some clients spend eight to ten hours on the boat. The clientele is varied: beginners who have never cast a lure, experienced anglers after a big fish, people with disabilities.
+
+And then there are the stories nobody plans for. Cédric remembers a group of online poker players who had never met each other anywhere but behind a screen, and who chose a fishing trip to finally meet in person.
+
+## Pike, black bass and strict catch and release
+
+The target species are mainly pike and black bass, most often on lures, and on the fly depending on the season. Here the pike is an ambush hunter, worked along the weed beds and the drop-offs.
+
+On the boat the rule allows no exception: every fish goes back in the water. Strict catch and release. That is the price of keeping the pleasure of fishing and respect for the environment together over the long run.
+
+## The Tarn is never far away
+
+Settled in Spain, Cédric has not forgotten Graulhet. Every summer the family heads back up to the Tarn — and he goes fishing there.
+
+*"Even on holiday here, I can't stop myself going fishing. It's in me!"*
+
+## Come and fish with us
+
+Nature. Passion. Good humour. The formula has not changed since day one.
+
+If you would like to organise a stay, write to us or contact us directly on WhatsApp: we will build the programme around your target species, your level and what you feel like doing. Get in touch for our rates.
+
+---
+
+*Original article: [La Dépêche du Midi, 26 October 2026](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+      `,
+      es: `
+# De cartero en el Tarn a guía de pesca en Extremadura
+
+*A partir del reportaje publicado por La Dépêche du Midi el 26 de octubre de 2026, firmado por E. L. — [leer el artículo original](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+
+Hace apenas unos años, Cédric Gandini repartía el correo por las calles de Graulhet, en el departamento francés del Tarn. Hoy, a sus 43 años, pasa los días al timón de una embarcación en los embalses de Extremadura. Entre una cosa y otra: un cambio de rumbo sin red, y una pasión que nunca lo ha soltado.
+
+## La pesca antes que el oficio
+
+Mucho antes de pensar en vivir de ello, Cédric gastó sus botas en las orillas del Tarn. En 2016 obtiene el título francés de monitor y guía de pesca, con la idea de transmitir más que de pescar sin más. Un año de actividades con públicos muy distintos, de encuentros — y la confirmación de que ahí estaba su oficio.
+
+España le rondaba la cabeza desde hacía tiempo. Había venido a pescar varios años como cliente, lo suficiente para aprenderse la región, sus embalses y su potencial.
+
+## 2023: la ocasión que no podía dejar pasar
+
+Una empresa especializada en estancias de pesca buscaba relevo en Valdecaballeros, a unas dos horas y media de Madrid, a orillas del Guadiana. La oportunidad era buena, y el riesgo también: por entonces Cédric no dominaba ni el idioma ni los entresijos de la administración española.
+
+Deja el Tarn y se lanza solo, al frente de una estructura importante en el corazón de un enorme territorio de pesca. Tres años después, no se arrepiente ni un segundo.
+
+**«Fue asumir un gran riesgo, pero no me arrepiento».**
+
+## Un terreno de juego inmenso
+
+El alojamiento está a pocos minutos de varios embalses, y la embarcación, un Tracker 175 TXW, admite hasta tres personas a bordo. Las estancias se componen a la carta: alojamiento en el sitio, o simplemente jornadas de guiado.
+
+Y sobre todo — es lo que distingue a Dini Fishing de la mayoría de guías de la zona — puedes venir con tu propia embarcación y botarla directamente en nuestros spots, con tu float tube, o pescar desde la orilla. El guía se adapta a tu forma de pescar, y no al revés.
+
+## Jornadas largas, pescadores de todo tipo
+
+Algunos clientes pasan de ocho a diez horas en la embarcación. La clientela es variada: principiantes que nunca han lanzado un señuelo, pescadores experimentados que vienen a por un buen pez, personas con discapacidad.
+
+Y luego están las historias que nadie prevé. Cédric recuerda a un grupo de jugadores de póker en línea que nunca se habían visto salvo detrás de una pantalla, y que eligieron una estancia de pesca para conocerse por fin en persona.
+
+## Lucios, black bass y captura y suelta integral
+
+Las especies buscadas son sobre todo el lucio y el black bass, casi siempre al señuelo y a mosca según la temporada. Aquí el lucio se pesca como cazador al acecho, a lo largo de las praderas de vegetación y de los quiebros de fondo.
+
+En la embarcación la regla no admite excepción: todos los peces vuelven al agua. Captura y suelta integral. Es el precio de que el placer de la pesca y el respeto por el medio aguanten juntos a largo plazo.
+
+## El Tarn nunca queda lejos
+
+Instalado en España, Cédric no ha olvidado Graulhet. Cada verano la familia sube al Tarn — y allí vuelve a pescar.
+
+*«Incluso de vacaciones aquí, no puedo evitar ir a pescar. ¡Lo llevo dentro!»*
+
+## Ven a pescar con nosotros
+
+Naturaleza. Pasión. Buen humor. La fórmula no ha cambiado desde el primer día.
+
+Si quieres organizar una estancia, escríbenos o contáctanos directamente por WhatsApp: construiremos el programa según tus especies objetivo, tu nivel y tus ganas. Contáctanos para conocer las tarifas.
+
+---
+
+*Artículo original: [La Dépêche du Midi, 26 de octubre de 2026](https://www.ladepeche.fr/2026/10/26/sans-parler-espagnol-ce-facteur-du-tarn-a-tout-plaque-pour-devenir-guide-de-peche-de-lautre-cote-des-pyrenees-13620863.php)*
+      `,
+    },
+  },
 ]
